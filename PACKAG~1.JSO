@@ -1,0 +1,21 @@
+{
+  "name": "aftab-khan-design-system",
+  "version": "1.0.0",
+  "description": "Design system and brand identity for Aftab Khan — SEO, AI Marketing & Growth. Token-driven, dark-mode ready.",
+  "keywords": ["design-system", "design-tokens", "brand", "css-variables", "style-guide"],
+  "author": "Aftab Khan",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "main": "tokens/tokens.css",
+  "style": "css/components.css",
+  "exports": {
+    "./tokens.css": "./tokens/tokens.css",
+    "./tokens.json": "./tokens/tokens.json",
+    "./components.css": "./css/components.css"
+  },
+  "designTokens": "tokens/tokens.json",
+  "scripts": {
+    "start": "npx serve styleguide"
+  }
+}
